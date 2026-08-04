@@ -1,11 +1,17 @@
 # LaTeX Follow
 
+[![Open VSX](https://img.shields.io/open-vsx/v/xccElephant/latex-follow)](https://open-vsx.org/extension/xccElephant/latex-follow)
+
 Toggleable "follow PDF" for [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop):
 while active, the PDF preview follows the line your cursor is on, by
 automatically triggering LaTeX Workshop's forward SyncTeX search.
 
 Inspired by [vimtex-follow](https://github.com/itsfernn/vimtex-follow) for
 Neovim/VimTeX.
+
+Install from [Open VSX](https://open-vsx.org/extension/xccElephant/latex-follow)
+(used by Cursor and other VS Code-compatible editors), or search for
+"LaTeX Follow" in the Extensions panel.
 
 ## How it works
 
@@ -29,7 +35,7 @@ Neovim/VimTeX.
 
 - Click the status bar item (bottom right, next to the language mode) to
   toggle follow mode for the current document.
-- `Cmd+Alt+F` (macOS) / `Ctrl+Alt+F` (Windows/Linux) toggles follow mode.
+- `Cmd+Option+F` (macOS) / `Ctrl+Alt+F` (Windows/Linux) toggles follow mode.
 - Commands: `LaTeX Follow: Toggle`, `LaTeX Follow: Enable`, `LaTeX Follow: Disable`.
 
 ## Settings
