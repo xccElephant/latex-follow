@@ -1,5 +1,9 @@
 # LaTeX Follow
 
+<p align="center">
+  <img src="icon.png" width="96" height="96" alt="LaTeX Follow icon" />
+</p>
+
 [![Open VSX](https://img.shields.io/open-vsx/v/xccElephant/latex-follow)](https://open-vsx.org/extension/xccElephant/latex-follow)
 
 Toggleable "follow PDF" for [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop):

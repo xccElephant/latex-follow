@@ -2,8 +2,9 @@
   "name": "latex-follow",
   "displayName": "LaTeX Follow",
   "description": "Toggleable auto-forward-search: PDF preview follows the cursor in LaTeX Workshop.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "xccElephant",
+  "icon": "icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
